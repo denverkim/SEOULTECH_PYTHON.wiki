@@ -1,4 +1,3 @@
-# Data Mining with Python Programming
 * Intro to Course 과목소개 
 * Python Basics 파이썬 설치, 기초,  자료구조, 변수, 연산 [LAB#1](https://github.com/denverkim/SEOULTECH_PYTHON/blob/master/LAB1.py)
 * Getting Started with pandas 팬다스를 이용한 데이터분석 기초 
